@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
+tests
+ref
+
+# Local commit helper, not part of the project
+comit.sh
