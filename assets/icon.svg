@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Rater-Prohori icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1226"/>
+      <stop offset="1" stop-color="#1d3a6e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <mask id="moonMask">
+      <rect x="0" y="0" width="120" height="120" fill="#ffffff"/>
+      <circle cx="66" cy="40" r="11" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="120" height="120" rx="26" fill="url(#bg)"/>
+  <path d="M60 20l30 11v23c0 20-12 36-30 44-18-8-30-24-30-44V31z" fill="#0b1226" stroke="url(#edge)" stroke-width="4"/>
+  <circle cx="60" cy="45" r="14" fill="#e6f6ff" mask="url(#moonMask)"/>
+  <path d="M47 64l9 9 18-19" fill="none" stroke="#5eead4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
