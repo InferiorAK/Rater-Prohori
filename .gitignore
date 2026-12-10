@@ -8,4 +8,4 @@ tests
 ref
 
 # Local commit helper, not part of the project
-comit.sh
+commit.sh
