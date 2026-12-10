@@ -1,8 +1,38 @@
-# Rater-Prohori: Night Watch
+<div align="center">
 
-A single-worker FastAPI service that answers one fraud decision per event for the
-Night Watch micro-night. It implements the contract in `docs/ARCHITECTURE.md` and
-`docs/FEATURES.md`.
+<img src="assets/icon.svg" width="120" height="120" alt="Rater-Prohori icon">
+
+# Rater-Prohori
+
+**Real-Time Fraud Decision Engine** | Night Watch Mission 01 | Byte City Bank
+
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776ab?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.166-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Uvicorn](https://img.shields.io/badge/Uvicorn-0.56-499848?style=flat-square&logo=gunicorn&logoColor=white)](https://www.uvicorn.org/)
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ed?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Docs](https://img.shields.io/badge/Docs-Architecture%20%2B%20Features-4f46e5?style=flat-square&logo=readthedocs&logoColor=white)](docs/ARCHITECTURE.md)
+
+[![Stars](https://img.shields.io/github/stars/InferiorAK/Rater-Prohori?style=flat-square&logo=github)](https://github.com/InferiorAK/Rater-Prohori)
+[![Forks](https://img.shields.io/github/forks/InferiorAK/Rater-Prohori?style=flat-square&logo=github)](https://github.com/InferiorAK/Rater-Prohori)
+[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=InferiorAK.Rater-Prohori)](https://github.com/InferiorAK/Rater-Prohori)
+
+---
+
+<h3>One verdict per event, in order, within the clock.</h3>
+<p><strong>Rater-Prohori</strong> (রাতের প্রহরী, "the night guard") is a single-worker FastAPI service built for <strong>Byte City AI Hackathon, Mission 01: Night Watch</strong>. It ingests a stream of banking events, rebuilds each night in sequence despite late, duplicate or out-of-order delivery, and returns one fraud decision per event: <strong>APPROVE</strong>, <strong>HOLD</strong> or <strong>DECLINE</strong>.</p>
+
+---
+
+</div>
+
+It implements the contract in [ARCHITECTURE.md](docs/ARCHITECTURE.md) and
+[FEATURES.md](docs/FEATURES.md).
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md): system design, sequencing, API contract and
+  error behavior.
+- [Features](docs/FEATURES.md): feature list, scoring and validation expectations.
 
 ## Run
 
@@ -733,7 +763,8 @@ winning decision, in evaluation order, deduplicated.
 
 ## AI assistants used
 
-- OpenCode coding agent with the **DeepSeek V4.1 Flash Free** model
+- I created the Architecture and Features documentation using **Claude Sonnet 5.5**
+- Then I implemented the service with OpenCode coding agent with the **DeepSeek V4.1 Flash Free** model
   (implementation, test generation and review).
 - The runtime optionally uses an OpenAI-compatible LLM only when the grader or
   operator supplies `LLM_API_KEY`; no key is stored in this repository.
